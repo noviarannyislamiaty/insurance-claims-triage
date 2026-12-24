@@ -1,0 +1,301 @@
+claim_id,queue,severity,severity_confidence,stp_eligible,red_flags,missing_fields,routing_reason
+CLM-26258,senior_adjuster,high,0.9845,False,late_reporting,,predicted high severity
+CLM-26803,senior_adjuster,high,0.8825,False,,,predicted high severity
+CLM-26542,senior_adjuster,high,0.7191,False,loss_within_30_days_of_inception,,predicted high severity
+CLM-26099,special_investigation_review,medium,0.6244,False,loss_within_30_days_of_inception;theft_without_police_report,estimated_damage,"red flags: loss_within_30_days_of_inception, theft_without_police_report"
+CLM-26294,fast_track,low,0.843,True,,,straight-through eligible
+CLM-26001,standard_adjuster,medium,0.8877,False,,,default adjuster handling
+CLM-26772,fast_track,low,0.9551,True,,,straight-through eligible
+CLM-26457,standard_adjuster,low,0.9683,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26005,senior_adjuster,high,0.8108,False,late_reporting,,predicted high severity
+CLM-26813,standard_adjuster,medium,0.8012,False,,,default adjuster handling
+CLM-26534,senior_adjuster,high,0.9816,False,,injuries,predicted high severity
+CLM-27049,standard_adjuster,medium,0.8573,False,,police_report,default adjuster handling
+CLM-26697,senior_adjuster,high,0.7264,False,,,predicted high severity
+CLM-26981,standard_adjuster,low,0.9926,False,,estimated_damage,default adjuster handling
+CLM-26284,standard_adjuster,low,0.5338,False,late_reporting,,single soft flag for adjuster attention: late_reporting
+CLM-26554,standard_adjuster,medium,0.5743,False,,incident_date;estimated_damage,default adjuster handling
+CLM-26838,senior_adjuster,high,0.8887,False,,,predicted high severity
+CLM-26747,standard_adjuster,medium,0.7987,False,,,default adjuster handling
+CLM-26468,standard_adjuster,low,0.9999,False,,location,default adjuster handling
+CLM-26009,standard_adjuster,low,0.5147,False,,,default adjuster handling
+CLM-27041,standard_adjuster,medium,0.8978,False,,,default adjuster handling
+CLM-27019,senior_adjuster,high,0.7171,False,,location,predicted high severity
+CLM-26670,standard_adjuster,low,0.9998,False,,location,default adjuster handling
+CLM-26396,standard_adjuster,medium,0.9155,False,,incident_date,default adjuster handling
+CLM-27021,fast_track,low,0.7743,True,,,straight-through eligible
+CLM-26392,senior_adjuster,high,0.813,False,,injuries,predicted high severity
+CLM-26762,fast_track,low,0.9966,True,,,straight-through eligible
+CLM-26842,standard_adjuster,low,0.8208,False,,,default adjuster handling
+CLM-26319,standard_adjuster,medium,0.5525,False,late_reporting,estimated_damage,single soft flag for adjuster attention: late_reporting
+CLM-27076,standard_adjuster,low,0.9996,False,frequent_prior_claims,location,single soft flag for adjuster attention: frequent_prior_claims
+CLM-26475,senior_adjuster,high,0.6457,False,,estimated_damage,predicted high severity
+CLM-26674,standard_adjuster,medium,0.4158,False,,incident_date;estimated_damage,default adjuster handling
+CLM-26899,senior_adjuster,high,0.5512,False,,estimated_damage,predicted high severity
+CLM-26958,standard_adjuster,low,0.6606,False,,,default adjuster handling
+CLM-26793,senior_adjuster,medium,0.5548,False,,,damage above 25000
+CLM-26992,standard_adjuster,medium,0.8521,False,,estimated_damage,default adjuster handling
+CLM-26445,senior_adjuster,high,0.9928,False,,,predicted high severity
+CLM-26273,standard_adjuster,medium,0.7088,False,theft_without_police_report,incident_date,single soft flag for adjuster attention: theft_without_police_report
+CLM-27121,senior_adjuster,high,0.9416,False,,,predicted high severity
+CLM-26595,standard_adjuster,medium,0.6324,False,,location,default adjuster handling
+CLM-26274,standard_adjuster,medium,0.7685,False,late_reporting,,single soft flag for adjuster attention: late_reporting
+CLM-26765,fast_track,low,0.9982,True,,,straight-through eligible
+CLM-26750,standard_adjuster,medium,0.6772,False,,estimated_damage;injuries,default adjuster handling
+CLM-26105,standard_adjuster,low,0.9652,False,,,default adjuster handling
+CLM-26213,standard_adjuster,medium,0.6389,False,,,default adjuster handling
+CLM-26259,standard_adjuster,medium,0.872,False,,estimated_damage,default adjuster handling
+CLM-26700,standard_adjuster,low,0.9535,False,,incident_date;location,default adjuster handling
+CLM-26503,standard_adjuster,low,0.6648,False,,,default adjuster handling
+CLM-26513,standard_adjuster,low,0.8589,False,,,default adjuster handling
+CLM-26625,standard_adjuster,medium,0.7871,False,,,default adjuster handling
+CLM-26106,senior_adjuster,high,0.9139,False,,location,predicted high severity
+CLM-26482,standard_adjuster,low,0.9101,False,,,default adjuster handling
+CLM-26611,standard_adjuster,low,0.9236,False,,,default adjuster handling
+CLM-26823,standard_adjuster,low,0.9926,False,frequent_prior_claims,,single soft flag for adjuster attention: frequent_prior_claims
+CLM-26852,standard_adjuster,low,0.7342,False,,,default adjuster handling
+CLM-26923,standard_adjuster,medium,0.8997,False,,,default adjuster handling
+CLM-26897,standard_adjuster,low,0.6724,False,,police_report,default adjuster handling
+CLM-27035,senior_adjuster,high,0.7955,False,,incident_date,predicted high severity
+CLM-26280,standard_adjuster,low,0.9995,False,,,default adjuster handling
+CLM-27073,special_investigation_review,medium,0.7862,False,late_reporting;frequent_prior_claims,,"red flags: late_reporting, frequent_prior_claims"
+CLM-26471,fast_track,low,0.9998,True,,,straight-through eligible
+CLM-27093,standard_adjuster,medium,0.7041,False,,injuries,default adjuster handling
+CLM-26972,senior_adjuster,high,0.9626,False,,,predicted high severity
+CLM-26209,special_investigation_review,high,0.993,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26494,standard_adjuster,medium,0.7051,False,,,default adjuster handling
+CLM-26810,standard_adjuster,medium,0.739,False,,,default adjuster handling
+CLM-26179,standard_adjuster,medium,0.4569,False,,,default adjuster handling
+CLM-26909,special_investigation_review,low,0.6905,False,loss_within_30_days_of_inception;late_reporting;suspicious_wording,,"red flags: loss_within_30_days_of_inception, late_reporting, suspicious_wording"
+CLM-27126,fast_track,low,0.7325,True,,,straight-through eligible
+CLM-26980,standard_adjuster,medium,0.9561,False,,,default adjuster handling
+CLM-26116,special_investigation_review,medium,0.8969,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26614,senior_adjuster,medium,0.7206,False,,location,damage above 25000
+CLM-26295,standard_adjuster,medium,0.6296,False,,,default adjuster handling
+CLM-26956,senior_adjuster,high,0.972,False,,,predicted high severity
+CLM-26358,standard_adjuster,medium,0.6397,False,,,default adjuster handling
+CLM-27015,standard_adjuster,medium,0.7202,False,theft_without_police_report,,single soft flag for adjuster attention: theft_without_police_report
+CLM-26092,standard_adjuster,medium,0.6245,False,,,default adjuster handling
+CLM-27081,senior_adjuster,high,0.4735,False,,estimated_damage,predicted high severity
+CLM-26661,standard_adjuster,medium,0.6833,False,late_reporting,injuries,single soft flag for adjuster attention: late_reporting
+CLM-26592,standard_adjuster,low,0.4973,False,,,default adjuster handling
+CLM-26854,fast_track,low,0.9958,True,,,straight-through eligible
+CLM-26432,senior_adjuster,high,0.8505,False,loss_within_30_days_of_inception,injuries,predicted high severity
+CLM-26142,fast_track,low,0.9357,True,,,straight-through eligible
+CLM-26629,fast_track,low,0.9628,True,,,straight-through eligible
+CLM-26955,standard_adjuster,low,0.9177,False,,location,default adjuster handling
+CLM-26867,standard_adjuster,medium,0.7901,False,,location,default adjuster handling
+CLM-26387,senior_adjuster,high,0.9361,False,,,predicted high severity
+CLM-26399,standard_adjuster,low,0.9508,False,,,default adjuster handling
+CLM-26232,standard_adjuster,medium,0.7858,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26919,special_investigation_review,high,0.9998,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26965,senior_adjuster,high,0.7874,False,loss_within_30_days_of_inception,,predicted high severity
+CLM-26829,fast_track,low,0.9999,True,,,straight-through eligible
+CLM-26702,standard_adjuster,low,0.975,False,,injuries,default adjuster handling
+CLM-26362,senior_adjuster,medium,0.4997,False,,,damage above 25000
+CLM-26568,standard_adjuster,medium,0.9073,False,,,default adjuster handling
+CLM-26985,standard_adjuster,medium,0.5628,False,,,default adjuster handling
+CLM-26015,special_investigation_review,low,0.6934,False,loss_within_30_days_of_inception;theft_without_police_report,,"red flags: loss_within_30_days_of_inception, theft_without_police_report"
+CLM-26891,senior_adjuster,high,0.8957,False,,,predicted high severity
+CLM-26152,standard_adjuster,low,0.9267,False,,injuries,default adjuster handling
+CLM-26581,special_investigation_review,low,0.9999,False,suspicious_wording,incident_date,red flags: suspicious_wording
+CLM-26115,standard_adjuster,medium,0.5209,False,,estimated_damage,default adjuster handling
+CLM-26394,standard_adjuster,low,0.7125,False,,,default adjuster handling
+CLM-26421,senior_adjuster,high,0.998,False,,,predicted high severity
+CLM-27017,standard_adjuster,medium,0.7379,False,,injuries,default adjuster handling
+CLM-26060,fast_track,low,0.7975,True,,,straight-through eligible
+CLM-26262,standard_adjuster,low,0.5205,False,,,default adjuster handling
+CLM-27058,fast_track,low,0.9952,True,,,straight-through eligible
+CLM-26488,standard_adjuster,low,0.963,False,,location,default adjuster handling
+CLM-27006,senior_adjuster,high,0.9842,False,,injuries,predicted high severity
+CLM-26438,standard_adjuster,low,0.6549,False,loss_within_30_days_of_inception,estimated_damage,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26647,standard_adjuster,low,0.5006,False,,,default adjuster handling
+CLM-26576,standard_adjuster,low,0.6106,False,,estimated_damage,default adjuster handling
+CLM-27098,standard_adjuster,medium,0.7928,False,,,default adjuster handling
+CLM-26643,standard_adjuster,medium,0.6353,False,loss_within_30_days_of_inception,police_report,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26422,standard_adjuster,medium,0.5717,False,,estimated_damage,default adjuster handling
+CLM-26097,standard_adjuster,medium,0.9457,False,,location,default adjuster handling
+CLM-26328,standard_adjuster,medium,0.7202,False,,injuries,default adjuster handling
+CLM-26658,senior_adjuster,high,0.7353,False,,,predicted high severity
+CLM-26689,senior_adjuster,high,0.8526,False,,injuries,predicted high severity
+CLM-26795,senior_adjuster,high,0.4966,False,,location;estimated_damage,predicted high severity
+CLM-26653,standard_adjuster,low,0.9879,False,,estimated_damage,default adjuster handling
+CLM-26815,fast_track,low,0.9978,True,,,straight-through eligible
+CLM-26960,standard_adjuster,medium,0.4589,False,,,default adjuster handling
+CLM-26603,senior_adjuster,high,0.8095,False,,estimated_damage,predicted high severity
+CLM-27161,standard_adjuster,medium,0.5317,False,,estimated_damage;police_report,default adjuster handling
+CLM-26535,standard_adjuster,low,0.7792,False,frequent_prior_claims,,single soft flag for adjuster attention: frequent_prior_claims
+CLM-26938,senior_adjuster,high,0.9974,False,,,predicted high severity
+CLM-26454,standard_adjuster,medium,0.9135,False,,,default adjuster handling
+CLM-26877,special_investigation_review,medium,0.8923,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26226,senior_adjuster,high,0.5917,False,,,predicted high severity
+CLM-26624,standard_adjuster,medium,0.4891,False,,,default adjuster handling
+CLM-26999,standard_adjuster,medium,0.4822,False,,estimated_damage;police_report,default adjuster handling
+CLM-26405,senior_adjuster,high,0.5495,False,,,predicted high severity
+CLM-26185,standard_adjuster,medium,0.5248,False,,,default adjuster handling
+CLM-26108,fast_track,low,0.9996,True,,,straight-through eligible
+CLM-26433,senior_adjuster,high,0.4562,False,,estimated_damage,predicted high severity
+CLM-26349,standard_adjuster,low,0.9002,False,,loss_type;location,default adjuster handling
+CLM-26127,standard_adjuster,medium,0.7958,False,,police_report,default adjuster handling
+CLM-26042,fast_track,low,0.8097,True,,,straight-through eligible
+CLM-26855,standard_adjuster,low,0.53,False,,,default adjuster handling
+CLM-26744,standard_adjuster,medium,0.9332,False,,location;police_report,default adjuster handling
+CLM-26663,standard_adjuster,medium,0.6443,False,,location,default adjuster handling
+CLM-26993,fast_track,low,0.8832,True,,,straight-through eligible
+CLM-26808,senior_adjuster,high,0.9787,False,frequent_prior_claims,,predicted high severity
+CLM-26656,senior_adjuster,high,0.9423,False,,,predicted high severity
+CLM-26845,standard_adjuster,medium,0.4211,False,,location;estimated_damage,default adjuster handling
+CLM-27160,senior_adjuster,high,0.9575,False,,,predicted high severity
+CLM-26263,standard_adjuster,low,0.4481,False,,estimated_damage;police_report_number,default adjuster handling
+CLM-26367,standard_adjuster,medium,0.7006,False,late_reporting,injuries,single soft flag for adjuster attention: late_reporting
+CLM-27153,senior_adjuster,high,0.7199,False,,,predicted high severity
+CLM-27047,standard_adjuster,medium,0.8357,False,,estimated_damage;police_report,default adjuster handling
+CLM-26833,senior_adjuster,high,0.5484,False,,incident_date,predicted high severity
+CLM-26188,senior_adjuster,high,0.5874,False,,location;estimated_damage,predicted high severity
+CLM-26739,fast_track,low,0.7933,True,,,straight-through eligible
+CLM-26296,special_investigation_review,medium,0.8902,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26606,special_investigation_review,high,0.7112,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-27056,senior_adjuster,high,0.8499,False,,location,predicted high severity
+CLM-26102,senior_adjuster,high,0.3509,False,,estimated_damage;injuries,predicted high severity
+CLM-26719,standard_adjuster,medium,0.6178,False,,,default adjuster handling
+CLM-26016,standard_adjuster,low,0.8268,False,,incident_date,default adjuster handling
+CLM-26248,standard_adjuster,medium,0.8568,False,,estimated_damage;injuries,default adjuster handling
+CLM-26447,senior_adjuster,high,0.7296,False,,estimated_damage,predicted high severity
+CLM-27040,fast_track,low,0.7703,True,,,straight-through eligible
+CLM-26847,standard_adjuster,medium,0.8639,False,,incident_date,default adjuster handling
+CLM-26416,fast_track,low,0.8779,True,,,straight-through eligible
+CLM-26062,standard_adjuster,low,0.4932,False,,,default adjuster handling
+CLM-26250,standard_adjuster,low,0.9983,False,,,default adjuster handling
+CLM-26822,fast_track,low,0.8495,True,,,straight-through eligible
+CLM-26662,special_investigation_review,high,0.9824,False,suspicious_wording,injuries,red flags: suspicious_wording
+CLM-26766,standard_adjuster,low,0.8642,False,,estimated_damage,default adjuster handling
+CLM-26425,standard_adjuster,low,0.9998,False,,,default adjuster handling
+CLM-26306,standard_adjuster,medium,0.685,False,late_reporting,police_report,single soft flag for adjuster attention: late_reporting
+CLM-26380,standard_adjuster,medium,0.8696,False,,incident_date,default adjuster handling
+CLM-26235,senior_adjuster,high,0.9889,False,,,predicted high severity
+CLM-26007,senior_adjuster,high,0.74,False,,injuries,predicted high severity
+CLM-26588,standard_adjuster,low,0.87,False,frequent_prior_claims,location,single soft flag for adjuster attention: frequent_prior_claims
+CLM-26526,special_investigation_review,medium,0.8373,False,loss_within_30_days_of_inception;late_reporting,,"red flags: loss_within_30_days_of_inception, late_reporting"
+CLM-26895,standard_adjuster,medium,0.6722,False,,,default adjuster handling
+CLM-27096,standard_adjuster,medium,0.8845,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-27177,special_investigation_review,high,0.9383,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26857,senior_adjuster,high,0.9357,False,,,predicted high severity
+CLM-26212,senior_adjuster,high,0.8314,False,,estimated_damage,predicted high severity
+CLM-26086,standard_adjuster,medium,0.5239,False,loss_within_30_days_of_inception,estimated_damage,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26191,standard_adjuster,medium,0.8538,False,,police_report_number,default adjuster handling
+CLM-26164,special_investigation_review,high,0.9938,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26607,special_investigation_review,high,0.999,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26778,standard_adjuster,medium,0.6243,False,,,default adjuster handling
+CLM-26288,standard_adjuster,medium,0.8223,False,,injuries,default adjuster handling
+CLM-26084,fast_track,low,0.8608,True,,,straight-through eligible
+CLM-27184,standard_adjuster,medium,0.8881,False,,,default adjuster handling
+CLM-26129,standard_adjuster,low,0.8176,False,,police_report_number,default adjuster handling
+CLM-27117,fast_track,low,0.9996,True,,,straight-through eligible
+CLM-26221,senior_adjuster,high,0.5333,False,,,predicted high severity
+CLM-26760,standard_adjuster,low,0.9536,False,loss_within_30_days_of_inception,location;estimated_damage,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-27028,standard_adjuster,low,0.9694,False,,estimated_damage,default adjuster handling
+CLM-26146,standard_adjuster,low,0.7966,False,,,default adjuster handling
+CLM-26389,standard_adjuster,medium,0.9518,False,late_reporting,,single soft flag for adjuster attention: late_reporting
+CLM-26407,fast_track,low,0.9959,True,,,straight-through eligible
+CLM-26074,standard_adjuster,medium,0.9395,False,,,default adjuster handling
+CLM-26680,fast_track,low,0.9965,True,,,straight-through eligible
+CLM-26165,standard_adjuster,medium,0.9572,False,,police_report,default adjuster handling
+CLM-26109,standard_adjuster,medium,0.4882,False,,,default adjuster handling
+CLM-26754,standard_adjuster,medium,0.7528,False,,,default adjuster handling
+CLM-27060,special_investigation_review,medium,0.9105,False,loss_within_30_days_of_inception;frequent_prior_claims,estimated_damage,"red flags: loss_within_30_days_of_inception, frequent_prior_claims"
+CLM-26013,standard_adjuster,low,0.9967,False,,,default adjuster handling
+CLM-27197,standard_adjuster,medium,0.7229,False,,,default adjuster handling
+CLM-26753,standard_adjuster,low,0.9638,False,,,default adjuster handling
+CLM-26728,special_investigation_review,medium,0.7512,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26276,fast_track,low,0.9535,True,,,straight-through eligible
+CLM-26357,standard_adjuster,low,0.6156,False,,incident_date,default adjuster handling
+CLM-26589,standard_adjuster,medium,0.8035,False,,,default adjuster handling
+CLM-26735,standard_adjuster,low,0.8783,False,,injuries,default adjuster handling
+CLM-26914,special_investigation_review,medium,0.905,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26128,fast_track,low,0.9995,True,,,straight-through eligible
+CLM-26752,senior_adjuster,high,0.7711,False,,,predicted high severity
+CLM-26166,fast_track,low,0.9191,True,,,straight-through eligible
+CLM-26872,special_investigation_review,high,0.9902,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-26017,standard_adjuster,medium,0.775,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-27195,senior_adjuster,high,0.7048,False,,,predicted high severity
+CLM-26505,senior_adjuster,high,0.408,False,theft_without_police_report,incident_date;estimated_damage,predicted high severity
+CLM-26230,special_investigation_review,high,0.9992,False,damage_near_sum_insured;frequent_prior_claims;suspicious_wording,,"red flags: damage_near_sum_insured, frequent_prior_claims, suspicious_wording"
+CLM-27030,fast_track,low,0.9257,True,,,straight-through eligible
+CLM-27150,standard_adjuster,medium,0.9275,False,,,default adjuster handling
+CLM-26743,senior_adjuster,high,0.6737,False,,estimated_damage,predicted high severity
+CLM-26049,standard_adjuster,medium,0.5687,False,,estimated_damage,default adjuster handling
+CLM-26514,fast_track,low,0.999,True,,,straight-through eligible
+CLM-26322,special_investigation_review,high,0.8623,False,suspicious_wording,incident_date,red flags: suspicious_wording
+CLM-26465,standard_adjuster,low,0.5466,False,,estimated_damage,default adjuster handling
+CLM-26112,standard_adjuster,low,0.9998,False,,,default adjuster handling
+CLM-26948,fast_track,low,0.9956,True,,,straight-through eligible
+CLM-26080,standard_adjuster,low,0.5251,False,,estimated_damage,default adjuster handling
+CLM-26141,senior_adjuster,high,0.5263,False,,incident_date;estimated_damage,predicted high severity
+CLM-26065,special_investigation_review,high,0.9989,False,damage_near_sum_insured,,red flags: damage_near_sum_insured
+CLM-27106,senior_adjuster,high,0.9031,False,,,predicted high severity
+CLM-26784,special_investigation_review,high,0.9987,False,damage_near_sum_insured;frequent_prior_claims,,"red flags: damage_near_sum_insured, frequent_prior_claims"
+CLM-26231,senior_adjuster,high,0.8891,False,,,predicted high severity
+CLM-26312,standard_adjuster,low,0.9859,False,,estimated_damage,default adjuster handling
+CLM-26998,special_investigation_review,medium,0.8846,False,damage_near_sum_insured;suspicious_wording,,"red flags: damage_near_sum_insured, suspicious_wording"
+CLM-27078,standard_adjuster,medium,0.7841,False,,,default adjuster handling
+CLM-26615,standard_adjuster,medium,0.7391,False,,incident_date,default adjuster handling
+CLM-26107,standard_adjuster,medium,0.5027,False,theft_without_police_report,,single soft flag for adjuster attention: theft_without_police_report
+CLM-26449,fast_track,low,0.8861,True,,,straight-through eligible
+CLM-26030,standard_adjuster,low,0.8001,False,,location,default adjuster handling
+CLM-27063,senior_adjuster,high,0.512,False,,,predicted high severity
+CLM-26655,standard_adjuster,low,0.9365,False,,police_report,default adjuster handling
+CLM-26227,senior_adjuster,high,0.8625,False,,police_report,predicted high severity
+CLM-26366,standard_adjuster,low,0.6,False,,,default adjuster handling
+CLM-26516,standard_adjuster,low,0.6078,False,,,default adjuster handling
+CLM-26824,standard_adjuster,low,0.8389,False,,incident_date,default adjuster handling
+CLM-26137,fast_track,low,0.9999,True,,,straight-through eligible
+CLM-26285,standard_adjuster,low,0.5988,False,theft_without_police_report,,single soft flag for adjuster attention: theft_without_police_report
+CLM-26222,standard_adjuster,medium,0.6019,False,,,default adjuster handling
+CLM-27171,standard_adjuster,medium,0.5461,False,,incident_date;estimated_damage,default adjuster handling
+CLM-26844,standard_adjuster,low,0.7967,False,,incident_date,default adjuster handling
+CLM-26170,standard_adjuster,medium,0.7635,False,,,default adjuster handling
+CLM-26158,standard_adjuster,medium,0.4887,False,,estimated_damage,default adjuster handling
+CLM-26409,senior_adjuster,high,0.8744,False,,,predicted high severity
+CLM-26696,standard_adjuster,medium,0.9141,False,,incident_date,default adjuster handling
+CLM-26738,senior_adjuster,high,0.9376,False,,,predicted high severity
+CLM-26931,standard_adjuster,low,0.9405,False,late_reporting,,single soft flag for adjuster attention: late_reporting
+CLM-26064,senior_adjuster,high,0.7365,False,,location;police_report,predicted high severity
+CLM-27092,senior_adjuster,high,0.704,False,,,predicted high severity
+CLM-26945,fast_track,low,0.9983,True,,,straight-through eligible
+CLM-26892,standard_adjuster,medium,0.6548,False,,incident_date,default adjuster handling
+CLM-26864,fast_track,low,0.9848,True,,,straight-through eligible
+CLM-26431,fast_track,low,0.9619,True,,,straight-through eligible
+CLM-26839,special_investigation_review,low,0.9994,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26363,senior_adjuster,high,0.9507,False,,estimated_damage,predicted high severity
+CLM-26047,standard_adjuster,low,0.8839,False,,location,default adjuster handling
+CLM-26820,standard_adjuster,low,0.9848,False,,,default adjuster handling
+CLM-27062,standard_adjuster,low,0.9765,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26602,standard_adjuster,low,0.7796,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26774,fast_track,low,0.8913,True,,,straight-through eligible
+CLM-26257,fast_track,low,0.9986,True,,,straight-through eligible
+CLM-26522,standard_adjuster,medium,0.5665,False,,incident_date;estimated_damage,default adjuster handling
+CLM-26491,fast_track,low,0.9994,True,,,straight-through eligible
+CLM-26553,senior_adjuster,high,0.8063,False,,location;estimated_damage,predicted high severity
+CLM-26683,senior_adjuster,high,0.9934,False,,,predicted high severity
+CLM-26159,standard_adjuster,medium,0.7181,False,,,default adjuster handling
+CLM-27091,fast_track,low,0.9978,True,,,straight-through eligible
+CLM-26901,standard_adjuster,medium,0.5066,False,,,default adjuster handling
+CLM-26708,standard_adjuster,low,0.8185,False,loss_within_30_days_of_inception,estimated_damage,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26737,special_investigation_review,high,0.7228,False,suspicious_wording,estimated_damage,red flags: suspicious_wording
+CLM-26028,standard_adjuster,medium,0.6983,False,loss_within_30_days_of_inception,,single soft flag for adjuster attention: loss_within_30_days_of_inception
+CLM-26797,special_investigation_review,medium,0.8931,False,suspicious_wording,,red flags: suspicious_wording
+CLM-26462,fast_track,low,0.9972,True,,,straight-through eligible
+CLM-26657,standard_adjuster,medium,0.7097,False,,,default adjuster handling
+CLM-26853,standard_adjuster,low,0.9533,False,,,default adjuster handling
+CLM-26745,senior_adjuster,high,0.6739,False,,estimated_damage,predicted high severity
+CLM-26556,senior_adjuster,high,0.7747,False,,,predicted high severity
+CLM-26484,standard_adjuster,medium,0.613,False,,,default adjuster handling
+CLM-26220,standard_adjuster,medium,0.6606,False,,incident_date;location;injuries,default adjuster handling
+CLM-26354,special_investigation_review,low,0.9308,False,loss_within_30_days_of_inception;late_reporting;frequent_prior_claims,police_report_number,"red flags: loss_within_30_days_of_inception, late_reporting, frequent_prior_claims"
+CLM-26414,senior_adjuster,high,0.7384,False,,injuries,predicted high severity
+CLM-26318,fast_track,low,0.999,True,,,straight-through eligible
+CLM-26507,standard_adjuster,low,0.7067,False,,incident_date,default adjuster handling
+CLM-26933,standard_adjuster,medium,0.7131,False,,,default adjuster handling
+CLM-26841,standard_adjuster,low,0.9615,False,,,default adjuster handling
+CLM-26673,standard_adjuster,medium,0.5181,False,,,default adjuster handling
+CLM-26144,fast_track,low,0.9919,True,,,straight-through eligible

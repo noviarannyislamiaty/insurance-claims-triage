@@ -1,0 +1,164 @@
+[
+  {
+    "claim_id": "CLM-26258",
+    "extraction": {
+      "loss_type": "home_fire",
+      "incident_date": "2026-09-09",
+      "location": "Fernmoor",
+      "injuries": false,
+      "injury_count": 0,
+      "police_report": null,
+      "police_report_number": null,
+      "vehicles_involved": null,
+      "estimated_damage": 45400.0
+    },
+    "completeness": {
+      "complete": true,
+      "missing_fields": [],
+      "info_request_draft": null
+    },
+    "severity": "high",
+    "severity_confidence": 0.9845,
+    "stp_eligible": false,
+    "stp_reasons": [
+      "loss type home_fire not STP-eligible",
+      "predicted severity high",
+      "damage not <= 3000",
+      "red flags present"
+    ],
+    "red_flags": [
+      "late_reporting"
+    ],
+    "queue": "senior_adjuster",
+    "routing_reason": "predicted high severity"
+  },
+  {
+    "claim_id": "CLM-26803",
+    "extraction": {
+      "loss_type": "home_storm",
+      "incident_date": "2026-06-07",
+      "location": "Riverton",
+      "injuries": null,
+      "injury_count": null,
+      "police_report": null,
+      "police_report_number": null,
+      "vehicles_involved": null,
+      "estimated_damage": 45500.0
+    },
+    "completeness": {
+      "complete": true,
+      "missing_fields": [],
+      "info_request_draft": null
+    },
+    "severity": "high",
+    "severity_confidence": 0.8825,
+    "stp_eligible": false,
+    "stp_reasons": [
+      "predicted severity high",
+      "damage not <= 3000"
+    ],
+    "red_flags": [],
+    "queue": "senior_adjuster",
+    "routing_reason": "predicted high severity"
+  },
+  {
+    "claim_id": "CLM-26542",
+    "extraction": {
+      "loss_type": "auto_theft",
+      "incident_date": "2026-03-20",
+      "location": "Marlow Heights",
+      "injuries": null,
+      "injury_count": null,
+      "police_report": true,
+      "police_report_number": "PR-549873",
+      "vehicles_involved": 1,
+      "estimated_damage": 21200.0
+    },
+    "completeness": {
+      "complete": true,
+      "missing_fields": [],
+      "info_request_draft": null
+    },
+    "severity": "high",
+    "severity_confidence": 0.7191,
+    "stp_eligible": false,
+    "stp_reasons": [
+      "loss type auto_theft not STP-eligible",
+      "predicted severity high",
+      "damage not <= 3000",
+      "policy younger than 60 days at loss",
+      "red flags present"
+    ],
+    "red_flags": [
+      "loss_within_30_days_of_inception"
+    ],
+    "queue": "senior_adjuster",
+    "routing_reason": "predicted high severity"
+  },
+  {
+    "claim_id": "CLM-26099",
+    "extraction": {
+      "loss_type": "auto_theft",
+      "incident_date": "2026-11-11",
+      "location": "Ashford",
+      "injuries": null,
+      "injury_count": null,
+      "police_report": false,
+      "police_report_number": null,
+      "vehicles_involved": 1,
+      "estimated_damage": null
+    },
+    "completeness": {
+      "complete": false,
+      "missing_fields": [
+        "estimated_damage"
+      ],
+      "info_request_draft": "Subject: Claim CLM-26099 - a few details needed\n\nHello,\n\nThank you for reporting your claim. To keep it moving, could you reply with:\n1. Do you have a repair quote or an estimate of the damage amount?\n\nKind regards,\nClaims Intake Team (DRAFT - not sent; requires handler review)"
+    },
+    "severity": "medium",
+    "severity_confidence": 0.6244,
+    "stp_eligible": false,
+    "stp_reasons": [
+      "incomplete: estimated_damage",
+      "loss type auto_theft not STP-eligible",
+      "predicted severity medium",
+      "damage not <= 3000",
+      "policy younger than 60 days at loss",
+      "red flags present"
+    ],
+    "red_flags": [
+      "loss_within_30_days_of_inception",
+      "theft_without_police_report"
+    ],
+    "queue": "special_investigation_review",
+    "routing_reason": "red flags: loss_within_30_days_of_inception, theft_without_police_report"
+  },
+  {
+    "claim_id": "CLM-26294",
+    "extraction": {
+      "loss_type": "home_water",
+      "incident_date": "2026-05-30",
+      "location": "Pine Hollow",
+      "injuries": null,
+      "injury_count": null,
+      "police_report": null,
+      "police_report_number": null,
+      "vehicles_involved": null,
+      "estimated_damage": 2600.0
+    },
+    "completeness": {
+      "complete": true,
+      "missing_fields": [],
+      "info_request_draft": null
+    },
+    "severity": "low",
+    "severity_confidence": 0.843,
+    "stp_eligible": true,
+    "stp_reasons": [
+      "all checks passed"
+    ],
+    "red_flags": [],
+    "queue": "fast_track",
+    "routing_reason": "straight-through eligible"
+  }
+]

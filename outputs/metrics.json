@@ -1,0 +1,79 @@
+{
+  "n_claims_total": 1200,
+  "n_train": 900,
+  "n_test": 300,
+  "seed": 42,
+  "extraction_accuracy": {
+    "loss_type": 0.9958333333333333,
+    "incident_date": 1.0,
+    "location": 0.995,
+    "injuries": 0.9875,
+    "injury_count": 0.9875,
+    "police_report": 0.9908333333333333,
+    "police_report_number": 1.0,
+    "vehicles_involved": 0.9958333333333333,
+    "estimated_damage": 1.0,
+    "macro_field_accuracy": 0.9947222222222223,
+    "all_fields_correct_rate": 0.9716666666666667
+  },
+  "severity": {
+    "macro_f1": 0.8938203014923826,
+    "accuracy": 0.8933333333333333,
+    "labels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "confusion_matrix": [
+      [
+        105,
+        5,
+        1
+      ],
+      [
+        12,
+        94,
+        8
+      ],
+      [
+        0,
+        6,
+        69
+      ]
+    ]
+  },
+  "triage": {
+    "n_claims": 300,
+    "stp_rate": 0.14333333333333334,
+    "incomplete_rate": 0.38,
+    "info_requests_drafted": 114,
+    "queue_counts": {
+      "senior_adjuster": 68,
+      "special_investigation_review": 29,
+      "fast_track": 43,
+      "standard_adjuster": 160
+    },
+    "queue_share": {
+      "senior_adjuster": 0.22666666666666666,
+      "special_investigation_review": 0.09666666666666666,
+      "fast_track": 0.14333333333333334,
+      "standard_adjuster": 0.5333333333333333
+    },
+    "red_flag_counts": {
+      "late_reporting": 14,
+      "loss_within_30_days_of_inception": 21,
+      "theft_without_police_report": 7,
+      "frequent_prior_claims": 10,
+      "damage_near_sum_insured": 11,
+      "suspicious_wording": 14
+    }
+  },
+  "siu_flags": {
+    "flag_recall_on_injected": 0.9411764705882353,
+    "siu_recall_on_injected": 0.4264705882352941,
+    "siu_precision_vs_injected": 1.0,
+    "n_injected": 68,
+    "n_siu": 29
+  },
+  "routing_agreement_vs_gold_inputs": 0.95
+}
